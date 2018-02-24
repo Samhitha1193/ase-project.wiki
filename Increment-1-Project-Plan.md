@@ -23,5 +23,5 @@ Design of an intelligent audio recognition model will help the specially abled p
 The model will also have the features for advertisement of Online products
 
 The proposed workflow diagram is as follows:
-https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_3.JPG
+![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_3.JPG)
 
