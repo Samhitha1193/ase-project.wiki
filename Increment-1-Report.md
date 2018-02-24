@@ -17,6 +17,13 @@ Added a video as well to get a better understanding of our project features.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_2.JPG)
 
+We have used two existing services for our project:
+One of them is the code to scan markers
+https://cdn.rawgit.com/jeromeetienne/AR.js/1.5.0/aframe/examples/vendor/aframe/build/aframe.min.js
+
+Other is used to use the AR-Camera in our application
+https://cdn.rawgit.com/jeromeetienne/AR.js/1.5.0/aframe/build/aframe-ar.js
+
 ## The proposed architecture diagram is as follows:
 ![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_3.JPG)
 
