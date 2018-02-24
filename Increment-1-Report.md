@@ -13,7 +13,7 @@ Added a video as well to get a better understanding of our project features.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_2.JPG)
 
-https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG)
 
  
 We have used two existing services for our project:
