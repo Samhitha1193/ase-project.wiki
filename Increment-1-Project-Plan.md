@@ -11,6 +11,9 @@ We chose Furniture Design as our field of Advertising
 Initially we have started with the front end development of our web application.
 Did some coding using html,css and js to give a overview of how and what our app will do.
 ![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture.JPG)
+Added a video as well to get a better understanding of our project features.
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_1.JPG)
 
 Moreover we will be working on:
 
