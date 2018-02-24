@@ -10,12 +10,15 @@ We chose Furniture Design as our field of Advertising
 
 Initially we have started with the front end development of our web application.
 Did some coding using html,css and js to give a overview of how and what our app will do.
-![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture.JPG)
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture.JPG)
+
 Added a video as well to get a better understanding of our project features.
 
-![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_1.JPG)
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_1.JPG)
 
-![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_2.JPG)
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_2.JPG)
+
 
 We have used two existing services for our project:
 One of them is the code to scan markers
@@ -25,7 +28,8 @@ Other is used to use the AR-Camera in our application
 https://cdn.rawgit.com/jeromeetienne/AR.js/1.5.0/aframe/build/aframe-ar.js
 
 ## The proposed architecture diagram is as follows:
-![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_3.JPG)
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG)
+
 
 ## Testing:
 
