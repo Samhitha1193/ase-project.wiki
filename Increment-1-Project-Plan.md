@@ -11,3 +11,10 @@ We chose Furniture Design as our field of Advertising
 Initially we have started with the front end development of our web application.
 Did some coding using html,css and js to give a overview of how and what our app will do.
 
+Moreover we will be working on:
+
+Design of an intelligent audio recognition model will help the specially abled people who are not able to hear properly
+The model will also have the features for advertisement of Online products
+
+The proposed workflow diagram is as follows:
+
