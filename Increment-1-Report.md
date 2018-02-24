@@ -6,14 +6,16 @@ We chose Furniture Design as our field of Advertising
 •	Amazon Shopping: Furniture placement (iOS), product recognition using camera/barcode, and product search
 Initially we have started with the front end development of our web application.
 Did some coding using html,css and js to give a overview of how and what our app will do.
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture.JPG)
  
 Added a video as well to get a better understanding of our project features.
 
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_2.JPG)
+
+https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG
 
  
-
- 
-
 We have used two existing services for our project:
 One of them is the code to scan markers
 https://cdn.rawgit.com/jeromeetienne/AR.js/1.5.0/aframe/examples/vendor/aframe/build/aframe.min.js
@@ -21,50 +23,40 @@ https://cdn.rawgit.com/jeromeetienne/AR.js/1.5.0/aframe/examples/vendor/aframe/b
 Other is used to use the AR-Camera in our application
 https://cdn.rawgit.com/jeromeetienne/AR.js/1.5.0/aframe/build/aframe-ar.js
 ## The proposed architecture diagram is as follows:
- 
+ ![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG)
 
 ## Testing:
 
 
-1. Unit Test Cases
-ID	Test Cases	Input Value	Expected Output
-1.1	On the open of application		.The front camera should be enabled
-2.1	Scan the ‘hiro’ marker (maybe a hardcopy)
-		Scan successfully
-2.2	Display a sphere on the marker		Display successfully
-
-2. Unit Test Results	
-ID	Test Cases	Pass/Fail	Date Tested
-1.1	On the open of application	Pass	2/23/2018
-2.1	Scan the ‘hiro’ marker (maybe a hardcopy)
-	Pass	2/23/2018
-2.2	Display a sphere on the marker	Pass	2/23/2018
 
 ## Implementation:
 We have implemented the application using AR.js on web in this increment.
 Some of the code snippets are as follows:
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/code_2.JPG)
  
  ARToolKit is an open-source library that we use to localize it through the phone camera.
 ## Deployment:
 We can experience efficient augmented reality for the web directly on your phone without installing any applications. We can host it on a server so that it can be accessible on phone.
 Here are the screenshots of the working application:
 The first image shows the activation of the web camera once the application is opened.
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/implementation1.jpg)
  
 This image shows the marker which we have used to scan.
- 
+ ![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/implementation2.jpg)
 The next image displays the sphere on the scan of the marker.
- 
+ ![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/implementation3.jpg)
 
 
 ## Work completed:
 We have began writing the code for the project. We were able to run the application on web successfully. As of now, the application is able to scan the ‘hiro’ marker and successfully display the sphere on top of it.
+https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/increment1.JPG
  
 
 ## Work to be completed: 
 We have to still work on the display of furniture instead of sphere. 
 Design of an intelligent audio recognition model will help the specially abled people who are not able to hear properly
 The model will also have the features for advertisement of Online products.
-
+https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/increment2.JPG
  
 
 ## Issues:
