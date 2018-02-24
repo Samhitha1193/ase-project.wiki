@@ -15,6 +15,8 @@ Added a video as well to get a better understanding of our project features.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_1.JPG)
 
+![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_2.JPG)
+
 Moreover we will be working on:
 
 Design of an intelligent audio recognition model will help the specially abled people who are not able to hear properly
