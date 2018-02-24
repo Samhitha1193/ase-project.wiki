@@ -3,7 +3,7 @@ The purpose of this project is to introduce Augmented reality in Advertising whi
 We chose Furniture Design as our field of Advertising
 
 
-	Existing Work:
+	## Existing Work:
 •	TheMine: Furniture placement app
 •	IKEA place: Furniture placement app
 •	Amazon Shopping: Furniture placement (iOS), product recognition using camera/barcode, and product search
@@ -17,19 +17,19 @@ Added a video as well to get a better understanding of our project features.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_2.JPG)
 
-The proposed architecture diagram is as follows:
+## The proposed architecture diagram is as follows:
 ![](https://github.com/Samhitha1193/ase-project/blob/master/documentation/Capture_3.JPG)
 
-Testing:
+## Testing:
 
-Implementation:
+## Implementation:
 
-Deployment:
+## Deployment:
 
 
-Work completed:
+## Work completed:
 
-Work to be completed:
+## Work to be completed:
 
 Design of an intelligent audio recognition model will help the specially abled people who are not able to hear properly
 The model will also have the features for advertisement of Online products
