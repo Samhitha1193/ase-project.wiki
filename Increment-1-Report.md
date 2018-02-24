@@ -27,7 +27,7 @@ https://cdn.rawgit.com/jeromeetienne/AR.js/1.5.0/aframe/build/aframe-ar.js
 
 ## Testing:
 
-
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/testing.JPG)
 
 ## Implementation:
 We have implemented the application using AR.js on web in this increment.
