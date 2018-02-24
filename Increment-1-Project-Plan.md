@@ -33,3 +33,7 @@ Added a video as well to get a better understanding of our project features.
 
 Design of an intelligent audio recognition model will help the specially abled people who are not able to hear properly
 The model will also have the features for advertisement of Online products
+
+## Issues:
+
+## Bibliography
