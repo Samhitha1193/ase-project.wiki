@@ -18,6 +18,11 @@ We chose Furniture Design as our field of Advertising
 
 product recognition using camera/barcode, and product search
 Initially we have started with the front end development of our web application.
+
+
+
+
+
 Did some coding using html,css and js to give a overview of how and what our app will do.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture.JPG)
