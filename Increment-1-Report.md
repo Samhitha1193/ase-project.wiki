@@ -10,7 +10,13 @@ We chose Furniture Design as our field of Advertising
 
 
 
-•	Amazon Shopping: Furniture placement (iOS), product recognition using camera/barcode, and product search
+•	Amazon Shopping: Furniture placement (iOS), 
+
+
+
+
+
+product recognition using camera/barcode, and product search
 Initially we have started with the front end development of our web application.
 Did some coding using html,css and js to give a overview of how and what our app will do.
 
