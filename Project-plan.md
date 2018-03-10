@@ -1,10 +1,21 @@
-This document provides an abstract idea of the project. The technologies and the objectives of the project are subject to change.
+This document provides an abstract idea of the project. 
+
+
+The technologies and the objectives of the project are subject to change.
 
 The purpose of this project is to introduce Augmented reality in Advertising which would help the companies to market their product.
 
-******Motivation******: Many companies face the downfall due to various reasons. One of them could be the lack of advertising of their products. This project is aimed at helping such companies improve their business with the latest advertising strategies such as augmented reality.
+******Motivation******:
 
-******Significance:****** virtual information can be changed dynamically, while the real-world information does not.
+
+ Many companies face the downfall due to various reasons. One of them could be the lack of advertising of their products. This project is aimed at helping such companies improve their business with the latest advertising strategies such as augmented reality.
+
+******Significance:****** 
+
+
+
+
+virtual information can be changed dynamically, while the real-world information does not.
 Allow user to use the application in standard mode as well as augmented reality mode.
 Allow user to have a sample view of how their advertisement would look in AR.
 
