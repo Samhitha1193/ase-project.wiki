@@ -38,7 +38,14 @@ Android SDK : To generate Android application (might change if web app is create
 
 ******Task responsibility:******
 Samhitha and Swati : Graphics
+
+
+
+
 Khushal and Zeenat : Connecting the speech/voice recognition with graphics
+
+
+
 
 ******References:******
 
