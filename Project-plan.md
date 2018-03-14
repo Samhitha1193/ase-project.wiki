@@ -27,6 +27,8 @@ Allow user to use the application in standard mode as well as augmented reality 
 
 Allow user to have a sample view of how their advertisement would look in AR.
 
+
+
 ******Objectives******: TO RECOGNISE VOICE AND SHOW AS GRAPHICS.
 
 ******Features:******
