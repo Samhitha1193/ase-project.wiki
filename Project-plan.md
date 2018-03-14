@@ -16,7 +16,15 @@ The purpose of this project is to introduce Augmented reality in Advertising whi
 
 
 virtual information can be changed dynamically, while the real-world information does not.
+
+
+
+
 Allow user to use the application in standard mode as well as augmented reality mode.
+
+
+
+
 Allow user to have a sample view of how their advertisement would look in AR.
 
 ******Objectives******: TO RECOGNISE VOICE AND SHOW AS GRAPHICS.
