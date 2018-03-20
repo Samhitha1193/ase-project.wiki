@@ -64,6 +64,31 @@ The following is the preview of the screenshot upon the scanning of the marker.
 
 # Deployment:
 We have deployed the application on the phone and were able to display the coffee table in 3D upon scanning of the marker in Augmented Reality.
+Below are the images taken while implementing the application on phone.
+The initial screen is for the login.
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/IMG-4051.JPG)
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/IMG-4052.JPG)
+
+The following is the first screen after successful login.
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/IMG-4053.JPG)
+
+This screen shows to scan the code so that the image can be displayed in 3D.
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/IMG-4050.JPG)
+
+Scanning of the image:
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/mobile%20scan.jpeg)
+
+Once the image is scanned, the coffee table is displayed in Augmented Reality.
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/coffe%20table%20sample.jpeg)
+
+Upon adjusting the image position using the symbols on the top, it looks like this:
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/ar%20coffee%20table.jpeg)
 # Project Management:
 ## Work completed:
    In phase-1 of the project, we have completed the work till displaying the shape of sphere upon scanning of the marker. Since the work was difficult with android native app and to test, we have done the app which is platform independent. It works both on ios and Android.
