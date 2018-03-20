@@ -54,7 +54,7 @@ Import and add 3D object. Here we have used the coffee table as example.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/11_coffetableobject.JPG)
 
-Add 2D widgets.Bind them to 3D widgets.
+Add 2D widgets.Bind them to 3D widgets.This was 3D modelling. It was done using GrabCad libraries and tutorials.
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/12_makingwidgets.JPG)
 
 Save, Review and publish to test the application.
