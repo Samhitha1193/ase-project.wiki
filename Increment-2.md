@@ -4,7 +4,15 @@
 # Testing:
 # Implementation:
 We have implemented the project using ThingWorx Studio. ThingWorx Studio is a powerful, easy-to-use tool that enables industrial enterprises to rapidly create scalable AR experiences that solve business problems and provide competitive differentiation.It helps us to build AR apps irrespective of the platform.
-Procedure:
+
+ThingWorx Studio is the only code-free authoring environment that enables industrial stakeholders to:
+
+Improve Time to Revenue by quickly creating AR content in an intuitive “drag and drop” authoring environment
+Reduce Costs and Complexity by leveraging existing 3D CAD geometries, step-by-step animations and IoT data to build engaging experiences
+Deliver Enterprise Scalability using a single universal application to view AR experiences on smart devices across the enterprise
+Simplify Content Creation for All Devices with out-of-the-box support for smartphones, tablets and wearable devices, including Microsoft HoloLens
+
+### Procedure:
 
 Create Account on ThingWorx Studio.
 
@@ -57,3 +65,6 @@ We have deployed the application on the phone and were able to display the coffe
 ## Work to be completed:
 ## Issues:
 # Bibliography:
+https://www.ptc.com/en/products/augmented-reality/thingworx-studio
+https://www.youtube.com/watch?v=O0vOJRwSZUU
+https://developer.thingworx.com/
