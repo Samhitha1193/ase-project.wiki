@@ -1,21 +1,24 @@
 # Existing Services/REST API:
-•	TheMine: Furniture placement app
 
-•	IKEA place: Furniture placement app
+There are similar apps like TheMine, IKEA and Amazon shopping which are the used for the advertising of the furniture. Ours is a similar application which scans the marker and displays the furniture on it.
+We are also planning to use the speech to text recognition in our project which would help the disabled people as well.
 
-•	Amazon Shopping: Furniture placement (iOS),product recognition using camera/barcode, and product search Initially we have started with the front end development of our web application.
 # Design:
+The following is the proposed Architecture diagram for our project.
+
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG)
 # Testing:
 # Implementation:
-We have implemented the project using ThingWorx Studio. ThingWorx Studio is a powerful, easy-to-use tool that enables industrial enterprises to rapidly create scalable AR experiences that solve business problems and provide competitive differentiation.It helps us to build AR apps irrespective of the platform.
+We have implemented the project using ThingWorx Studio. ThingWorx studio is a latest tool for Augmented Reality which helps the developers to develop AR applications with ease. It helps us to build AR apps irrespective of the platform which provides advantage to the companies to advertise their product. We don’t need to write lengthy lines of code for the implementation using this tool.
 
-ThingWorx Studio is the only code-free authoring environment that enables industrial stakeholders to:
+The major advantages of using this tool are:
+* Cost reduction
+* Easy to use
+* Platform independent
+* Supports the access on multiple devices.
+* Also enables to build animations.
+* It can be used for IoT data as well.
 
-Improve Time to Revenue by quickly creating AR content in an intuitive “drag and drop” authoring environment
-Reduce Costs and Complexity by leveraging existing 3D CAD geometries, step-by-step animations and IoT data to build engaging experiences
-Deliver Enterprise Scalability using a single universal application to view AR experiences on smart devices across the enterprise
-Simplify Content Creation for All Devices with out-of-the-box support for smartphones, tablets and wearable devices, including Microsoft HoloLens
 
 ### Procedure:
 
@@ -92,12 +95,28 @@ Upon adjusting the image position using the symbols on the top, it looks like th
 # Project Management:
 ## Work completed:
    In phase-1 of the project, we have completed the work till displaying the shape of sphere upon scanning of the marker. Since the work was difficult with android native app and to test, we have done the app which is platform independent. It works both on ios and Android.
+Tasks and responsibility:
+Samhitha - Code to display object, report (25%) - 30 hours approximately
+Swati Singh - 3D modelling, front end (25%) - 30 hours approximately
+Zeenat - Speech to text (25%) - 30 hours approximately
+Khushal - Speech to text (25%) - 30 hours approximately
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/increment%202.png)
+
 ## Work to be completed:
+80% of the project is already completed. We would be mostly working on the display of more furniture objects in Augmented Reality and to improvise the front end. 
+
+Tasks and responsibility:
+Swati Singh - Code to display object, report - 30 hours approximately
+Samhitha Tummanapalli - 3D modelling, front end - 30 hours approximately
+Zeenat - Speech to text - 30 hours approximately
+Khushal - Speech to text  - 30 hours approximately
+
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/increment%203.png)
 ## Issues:
+One of the major issue which we faced was that the speech to text recognition was easier on android and hence they were working on it. Hence now we have decided upon the development of web app which can be deployed both on android and ios.
+
 # Bibliography:
 https://www.ptc.com/en/products/augmented-reality/thingworx-studio
 https://www.youtube.com/watch?v=O0vOJRwSZUU
