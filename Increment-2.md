@@ -67,7 +67,11 @@ We have deployed the application on the phone and were able to display the coffe
 # Project Management:
 ## Work completed:
    In phase-1 of the project, we have completed the work till displaying the shape of sphere upon scanning of the marker. Since the work was difficult with android native app and to test, we have done the app which is platform independent. It works both on ios and Android.
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/increment%202.png)
 ## Work to be completed:
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/increment%203.png)
 ## Issues:
 # Bibliography:
 https://www.ptc.com/en/products/augmented-reality/thingworx-studio
