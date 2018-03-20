@@ -8,6 +8,10 @@ The following is the proposed Architecture diagram for our project.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG)
 # Testing:
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%2010.06.48%20PM.png)
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%2010.07.01%20PM.png)
+
 # Implementation:
 We have implemented the project using ThingWorx Studio. ThingWorx studio is a latest tool for Augmented Reality which helps the developers to develop AR applications with ease. It helps us to build AR apps irrespective of the platform which provides advantage to the companies to advertise their product. We don’t need to write lengthy lines of code for the implementation using this tool.
 
@@ -65,7 +69,24 @@ The following is the preview of the screenshot upon the scanning of the marker.
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/14_preview.JPG)
 
+Code for publish.js:
+Initialise the variables and the function to connect to the app.
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%209.23.51%20PM.png)
+
+Code for publishing the application:
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%209.24.00%20PM.png)
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%209.24.09%20PM.png)
+
+Css styling code snippets:
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%209.57.01%20PM.png)
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%209.57.15%20PM.png)
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%209.57.28%20PM.png)
 # Deployment:
+
 We have deployed the application on the phone and were able to display the coffee table in 3D upon scanning of the marker in Augmented Reality.
 Below are the images taken while implementing the application on phone.
 The initial screen is for the login.
