@@ -1,6 +1,11 @@
 # Existing Services/REST API:
-  
+•	TheMine: Furniture placement app
+
+•	IKEA place: Furniture placement app
+
+•	Amazon Shopping: Furniture placement (iOS),product recognition using camera/barcode, and product search Initially we have started with the front end development of our web application.
 # Design:
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG)
 # Testing:
 # Implementation:
 We have implemented the project using ThingWorx Studio. ThingWorx Studio is a powerful, easy-to-use tool that enables industrial enterprises to rapidly create scalable AR experiences that solve business problems and provide competitive differentiation.It helps us to build AR apps irrespective of the platform.
