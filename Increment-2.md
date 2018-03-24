@@ -5,9 +5,15 @@ We are also planning to use the speech to text recognition in our project which 
 
 # Design:
 The following is the proposed Architecture diagram for our project.
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/workflow.png)
 
-![](https://github.com/Samhitha1193/ase-project/blob/master/increment1/documentation/Capture_3.JPG)
+Sequence diagram for our project:
+
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/sequence.png)
+
+
 # Testing:
+
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%2010.06.48%20PM.png)
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%2010.07.01%20PM.png)
