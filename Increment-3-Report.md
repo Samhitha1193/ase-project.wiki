@@ -127,14 +127,14 @@ Upon adjusting the image position using the symbols on the top, it looks like th
 ## Work completed:
    In phase-1 of the project, we have completed the work till displaying the shape of sphere upon scanning of the marker. Since the work was difficult with android native app and to test, we have done the app which is platform independent. It works both on ios and Android.
 Tasks and responsibility:
-Samhitha - Code to display object, report (25%) - 30 hours approximately
-Swati Singh - 3D modelling, front end (25%) - 30 hours approximately
-Zeenat - Speech to text (25%) - 30 hours approximately
-Khushal - Speech to text (25%) - 30 hours approximately
+* Samhitha - Code to display object, report (25%) - 30 hours approximately
+* Swati Singh - 3D modelling, front end (25%) - 30 hours approximately
+* Zeenat - Speech to text (25%) - 30 hours approximately
+* Khushal - Speech to text (25%) - 30 hours approximately
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%203/documentation/Screen%20Shot%202018-04-23%20at%204.23.14%20PM.png)
 
-Future scope of the project:
+## Future scope of the project:
 This project currently runs on the scan of the marker. It can be modified to scan the real objects which would be in front of the user.
 We can also extend this project by adding the capabilities like shopping cart, integrating with other apps, showing suggestions to the user based on his preferences etc. 
 
