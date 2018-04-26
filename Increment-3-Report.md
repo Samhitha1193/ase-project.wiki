@@ -1,7 +1,6 @@
 # Existing Services/REST API:
 
-There are similar apps like TheMine, IKEA and Amazon shopping which are the used for the advertising of the furniture. Ours is a similar application which scans the marker and displays the furniture on it.
-We are also planning to use the speech to text recognition in our project which would help the disabled people as well.
+There are similar apps like TheMine, IKEA and Amazon shopping which are the used for the advertising of the furniture. Ours is a similar application which scans the marker and displays the furniture on it. 
 
 # Design:
 The following is the proposed Architecture diagram for our project.
@@ -134,6 +133,10 @@ Zeenat - Speech to text (25%) - 30 hours approximately
 Khushal - Speech to text (25%) - 30 hours approximately
 
 ![](https://github.com/Samhitha1193/ase-project/blob/master/increment%203/documentation/Screen%20Shot%202018-04-23%20at%204.23.14%20PM.png)
+
+Future scope of the project:
+This project currently runs on the scan of the marker. It can be modified to scan the real objects which would be in front of the user.
+We can also extend this project by adding the capabilities like shopping cart, integrating with other apps, showing suggestions to the user based on his preferences etc. 
 
 
 ## Issues:
