@@ -9,14 +9,13 @@ The following is the proposed Architecture diagram for our project.
 
 Sequence diagram for our project:
 
-![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/sequence.png)
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%203/documentation/Screen%20Shot%202018-04-23%20at%204.20.53%20PM.png)
 
 
 # Testing:
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%203/documentation/Screen%20Shot%202018-04-23%20at%205.53.14%20PM.png)
 
-![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%2010.06.48%20PM.png)
-
-![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/Screen%20Shot%202018-03-19%20at%2010.07.01%20PM.png)
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%203/documentation/Screen%20Shot%202018-04-23%20at%205.59.07%20PM.png)
 
 # Implementation:
 We have implemented the project using ThingWorx Studio. ThingWorx studio is a latest tool for Augmented Reality which helps the developers to develop AR applications with ease. It helps us to build AR apps irrespective of the platform which provides advantage to the companies to advertise their product. We don’t need to write lengthy lines of code for the implementation using this tool.
@@ -128,19 +127,9 @@ Swati Singh - 3D modelling, front end (25%) - 30 hours approximately
 Zeenat - Speech to text (25%) - 30 hours approximately
 Khushal - Speech to text (25%) - 30 hours approximately
 
-![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/increment%202.png)
-
-## Work to be completed:
-80% of the project is already completed. We would be mostly working on the display of more furniture objects in Augmented Reality and to improvise the front end. 
-
-Tasks and responsibility:
-Swati Singh - Code to display object, report - 30 hours approximately
-Samhitha Tummanapalli - 3D modelling, front end - 30 hours approximately
-Zeenat - Speech to text - 30 hours approximately
-Khushal - Speech to text  - 30 hours approximately
+![](https://github.com/Samhitha1193/ase-project/blob/master/increment%203/documentation/Screen%20Shot%202018-04-23%20at%204.23.14%20PM.png)
 
 
-![](https://github.com/Samhitha1193/ase-project/blob/master/increment%202/documentation/increment%203.png)
 ## Issues:
 One of the major issue which we faced was that the speech to text recognition was easier on android and hence they were working on it. Hence now we have decided upon the development of web app which can be deployed both on android and ios.
 
