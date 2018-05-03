@@ -6,4 +6,4 @@ https://www.youtube.com/watch?v=PFVzxPHgx1E&feature=youtu.be
 
 Project presentation link
 
-https://github.com/Samhitha1193/ase-project/blob/master/increment%203/AUGMENTED%20REALITY%20IN%20ADVERTISING.pptx
+https://github.com/Samhitha1193/ase-project/blob/master/AUGMENTED%20REALITY%20IN%20ADVERTISING%20(1).pptx
